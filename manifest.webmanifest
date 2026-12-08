@@ -1,6 +1,6 @@
 {
-  "name": "Cartiva",
-  "short_name": "Cartiva",
+  "name": "Cartiva Development",
+  "short_name": "Cartiva Dev",
   "description": "A simple grocery shopping list with saved lists, sharing, quantities, prices, budget tracking and offline support.",
   "start_url": "./",
   "scope": "./",
