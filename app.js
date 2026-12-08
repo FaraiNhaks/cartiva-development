@@ -1,5 +1,5 @@
 const CATEGORIES = [{"name":"🥖 Staples & Grains","items":["Rice","Mealie Meal","Pasta","Potatoes","Cereal","Bread","Sugar"]},{"name":"🥩 Meat & Protein","items":["Chicken","Beef","Mince","Sausage","Lamb"]},{"name":"🧅 Fresh Produce","items":["Onions","Tomatoes","Vegetables"]},{"name":"🥛 Dairy","items":["Milk","Cheese","Yoghurt","Butter","Mayonnaise"]},{"name":"🥤 Beverages","items":["Juice","Teabags"]},{"name":"🧂 Pantry & Cooking Essentials","items":["Spices","Cooking Oil","Tomato Sauce","Sweet Chilli Sauce","Balsamic Vinegar","Lemon Juice"]},{"name":"🧹 Cleaning & Laundry","items":["Sunlight Liquid","Laundry Agent","Fabric Softener","Handy Andy","Air Freshener","Bin Plastics"]},{"name":"🧻 Household Essentials","items":["Toilet Paper","Cleaning Cloths"]},{"name":"🩺 Health & Personal Care","items":["Pads/Tampons","Pain Killers","Body Lotion","Roll On","Colgate","Bathing Soap"]}];
-const KEY="my-grocery-list-v1";
+const KEY="cartiva-development-grocery-list-v1";
 const $=id=>document.getElementById(id);
 const money=n=>(Number(n)||0).toLocaleString("en-ZA",{minimumFractionDigits:2,maximumFractionDigits:2});
 const defaultCollapsed=()=>Object.fromEntries(CATEGORIES.map((_,i)=>[i,true]));
